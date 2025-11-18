@@ -1,0 +1,12 @@
+body {
+  font-family: system-ui;
+  background: #445566;
+  color: white;
+}
+.title {
+  text-align: center;
+}
+.centre-image{
+  display: block;
+  margin: auto;
+}
